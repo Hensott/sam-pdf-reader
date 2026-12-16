@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">SamReader</string>
+    <string name="library_title">Библиотека</string>
+    <string name="page_progress">Стр. %1$d из %2$d</string>
+    <string name="default_book_title">Документ</string>
+
+    <string name="action_add_pdf">Добавить PDF</string>
+    <string name="action_search">Поиск</string>
+    <string name="action_close_search">Закрыть поиск</string>
+    <string name="action_clear_search">Очистить поиск</string>
+    <string name="action_sort">Сортировка</string>
+    <string name="action_help">Обучение</string>
+    <string name="action_more_options">Действия с книгой</string>
+    <string name="action_rename">Переименовать</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_create">Создать</string>
+    <string name="action_move_to_folder">Переместить в папку</string>
+
+    <string name="search_hint">Поиск по названию…</string>
+    <string name="sort_recent">Недавно открытые</string>
+    <string name="sort_title">По названию</string>
+    <string name="sort_progress">По прогрессу</string>
+
+    <string name="folder_all">Все</string>
+    <string name="folder_uncategorized">Без папки</string>
+    <string name="folder_add">+ Папка</string>
+    <string name="folder_remove">Убрать из папки</string>
+    <string name="folder_new_inline">+ Создать папку</string>
+    <string name="dialog_create_folder_title">Новая папка</string>
+    <string name="dialog_rename_folder_title">Переименовать папку</string>
+    <string name="dialog_folder_name_label">Название папки</string>
+    <string name="dialog_delete_folder_title">Удалить папку?</string>
+    <string name="dialog_delete_folder_message">Папка «%1$s» будет удалена, но все PDF-файлы сохранятся в библиотеке.</string>
+    <string name="sheet_move_to_folder_title">Переместить в папку</string>
+    <string name="folder_deleted">Папка удалена</string>
+
+    <string name="empty_library_title">В библиотеке пока пусто</string>
+    <string name="empty_library_subtitle">Нажмите +, чтобы добавить PDF с устройства</string>
+    <string name="empty_folder_title">В этой папке пока нет книг</string>
+    <string name="empty_folder_subtitle">Переместите книги сюда через меню карточки (⋮)</string>
+    <string name="empty_search_title">Ничего не найдено</string>
+    <string name="empty_search_subtitle">Попробуйте изменить поисковый запрос</string>
+
+    <string name="dialog_rename_title">Переименовать книгу</string>
+    <string name="dialog_rename_label">Название</string>
+    <string name="dialog_delete_title">Удалить книгу?</string>
+    <string name="dialog_delete_message">Книга «%1$s» и её прогресс чтения будут удалены из библиотеки.</string>
+
+    <string name="importing_pdf">Импорт PDF…</string>
+    <string name="error_import_pdf">Не удалось открыть этот PDF-файл</string>
+    <string name="book_deleted">Книга удалена</string>
+
+    <string name="action_back">Назад в библиотеку</string>
+    <string name="reading_mode_paged">Постраничный режим</string>
+    <string name="reading_mode_scroll">Вертикальный скролл</string>
+    <string name="action_hide_hud">Скрыть панели</string>
+    <string name="previous_page">Предыдущая страница</string>
+    <string name="next_page">Следующая страница</string>
+    <string name="error_open_pdf">Не удалось открыть PDF-документ</string>
+
+    <string name="onboarding_step_counter">%1$d из %2$d</string>
+    <string name="onboarding_skip">Пропустить</string>
+    <string name="onboarding_next">Далее</string>
+    <string name="onboarding_got_it">Понятно</string>
+
+    <string name="onboarding_lib_fab">Нажмите сюда, чтобы добавить PDF-файл с устройства в библиотеку</string>
+    <string name="onboarding_lib_folders">Создавайте папки, чтобы удобно раскладывать книги по темам</string>
+    <string name="onboarding_lib_books">Нажмите на книгу, чтобы продолжить с того места, где остановились. Через меню книги можно перенести в папку, переименовать или удалить</string>
+
+    <string name="onboarding_reader_zone_left">Нажатие слева —\nстраница НАЗАД</string>
+    <string name="onboarding_reader_zone_center">Нажатие по центру —\nпоказать или скрыть меню</string>
+    <string name="onboarding_reader_zone_right">Нажатие справа —\nстраница ВПЕРЕД</string>
+    <string name="onboarding_reader_zones_card">Используйте зоны нажатия для быстрого перелистывания и управления панелями</string>
+    <string name="onboarding_reader_mode">Переключайтесь между перелистыванием страниц и плавным вертикальным скроллом</string>
+    <string name="onboarding_reader_hud">Нажмите, чтобы убрать все панели и читать на весь экран. Вернуть меню можно касанием по центру</string>
+</resources>

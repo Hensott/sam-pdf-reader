@@ -1,0 +1,21 @@
+# Сборка и кэш
+*.iml
+.gradle/
+build/
+app/build/
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Локальные настройки и IDE
+local.properties
+.idea/
+.DS_Store
+
+# Ключи подписи 
+*.jks
+*.keystore
+
+# Сами APK 
+*.apk
+*.aab

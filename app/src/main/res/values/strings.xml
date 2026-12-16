@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">SamReader</string>
+    <string name="library_title">Library</string>
+    <string name="page_progress">Page %1$d of %2$d</string>
+    <string name="default_book_title">Document</string>
+
+    <string name="action_add_pdf">Add PDF</string>
+    <string name="action_search">Search</string>
+    <string name="action_close_search">Close search</string>
+    <string name="action_clear_search">Clear search</string>
+    <string name="action_sort">Sort</string>
+    <string name="action_help">Show guide</string>
+    <string name="action_more_options">Book options</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_create">Create</string>
+    <string name="action_move_to_folder">Move to folder</string>
+
+    <string name="search_hint">Search books…</string>
+    <string name="sort_recent">Recently opened</string>
+    <string name="sort_title">By title</string>
+    <string name="sort_progress">By progress</string>
+
+    <string name="folder_all">All</string>
+    <string name="folder_uncategorized">No folder</string>
+    <string name="folder_add">+ Folder</string>
+    <string name="folder_remove">Remove from folder</string>
+    <string name="folder_new_inline">+ Create new folder</string>
+    <string name="dialog_create_folder_title">New folder</string>
+    <string name="dialog_rename_folder_title">Rename folder</string>
+    <string name="dialog_folder_name_label">Folder name</string>
+    <string name="dialog_delete_folder_title">Delete folder?</string>
+    <string name="dialog_delete_folder_message">Folder \"%1$s\" will be deleted, while all PDF files will remain in your library.</string>
+    <string name="sheet_move_to_folder_title">Move to folder</string>
+    <string name="folder_deleted">Folder deleted</string>
+
+    <string name="empty_library_title">No PDF files yet</string>
+    <string name="empty_library_subtitle">Tap + to add a PDF from your device</string>
+    <string name="empty_folder_title">No books in this folder</string>
+    <string name="empty_folder_subtitle">Move books here via the book menu (⋮)</string>
+    <string name="empty_search_title">Nothing found</string>
+    <string name="empty_search_subtitle">Try a different search query</string>
+
+    <string name="dialog_rename_title">Rename book</string>
+    <string name="dialog_rename_label">Title</string>
+    <string name="dialog_delete_title">Delete book?</string>
+    <string name="dialog_delete_message">\"%1$s\" and its reading progress will be removed from the library.</string>
+
+    <string name="importing_pdf">Importing PDF…</string>
+    <string name="error_import_pdf">Could not open this PDF file</string>
+    <string name="book_deleted">Book deleted</string>
+
+    <string name="action_back">Back to library</string>
+    <string name="reading_mode_paged">Paged mode</string>
+    <string name="reading_mode_scroll">Vertical scroll mode</string>
+    <string name="action_hide_hud">Hide panels</string>
+    <string name="previous_page">Previous page</string>
+    <string name="next_page">Next page</string>
+    <string name="error_open_pdf">Failed to load PDF document</string>
+
+    <string name="onboarding_step_counter">%1$d of %2$d</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_got_it">Got it</string>
+
+    <string name="onboarding_lib_fab">Tap here to add a PDF file from your device to the library</string>
+    <string name="onboarding_lib_folders">Create folders to organize your books by topic</string>
+    <string name="onboarding_lib_books">Tap a book to continue right where you left off. Use the book menu (⋮) to move to a folder, rename, or delete</string>
+
+    <string name="onboarding_reader_zone_left">Tap left —\nPREVIOUS page</string>
+    <string name="onboarding_reader_zone_center">Tap center —\nshow or hide menu</string>
+    <string name="onboarding_reader_zone_right">Tap right —\nNEXT page</string>
+    <string name="onboarding_reader_zones_card">Use screen tap zones to turn pages quickly and toggle the reader menu</string>
+    <string name="onboarding_reader_mode">Switch between page-by-page swiping and smooth vertical scrolling</string>
+    <string name="onboarding_reader_hud">Tap to hide all panels and read fullscreen. Tap the center of the screen to bring them back</string>
+</resources>
